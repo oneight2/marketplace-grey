@@ -1,0 +1,286 @@
+/* 1. BACKGROUND & FONTS */
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    /* Menggunakan background gambar abstrak yang estetik */
+    background-image: url('https://img.freepik.com/free-vector/gradient-blur-pink-blue-abstract-background_53876-117324.jpg');
+    background-size: cover;
+    background-attachment: fixed;
+    background-position: center;
+    /* Margin & Padding luar */
+    margin: 0;
+    padding: 40px 20px;
+    color: #333333;
+}
+
+/* Container utama agar konten rapi di tengah layar */
+.container {
+    max-width: 600px;
+    margin: 0 auto;
+    /* Margin otomatis kiri-kanan agar di tengah */
+}
+
+/* 2. STYLE UNTUK KARTU (BOX DESIGN) */
+.card {
+    /* Background transparan mewah (glassmorphism look) */
+    background-color: rgba(255, 255, 255, 0.9);
+    /* Border dengan gaya putus-putus (dashed) */
+    border: 2px dashed #4A90E2;
+    border-radius: 16px;
+    /* Membuat sudut membulat */
+    /* Padding dalam kartu agar tulisan tidak menempel ke border */
+    padding: 30px;
+    /* Margin bawah agar antar kartu ada jarak */
+    margin-bottom: 25px;
+    /* Box Shadow untuk memberikan efek timbul */
+    box-shadow: 0px 8px 20px rgba(0, 0, 0, 0.15);
+    /* Transisi halus saat ada perubahan (interaksi) */
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+/* Efek hover interaktif menggunakan transform dan box-shadow */
+.card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0px 12px 25px rgba(0, 0, 0, 0.2);
+}
+
+/* 3. HEADER SECTION */
+#header, #belajar-flex, #belajar-grid {
+    text-align: center;
+    /* Mengatur text rata tengah */
+    background-color: #2C3E50;
+    /* Background gelap agar kontras */
+    border-color: #18BC9C;
+    /* Warna border hijau toska */
+}
+
+#header h1 {
+    color: #FFFFFF;
+    /* Warna teks putih */
+    font-size: 28px;
+    margin-top: 0;
+    margin-bottom: 10px;
+    /* Margin bawah judul */
+}
+
+#header p {
+    color: #ECF0F1;
+    font-size: 16px;
+    margin: 0;
+}
+
+/* 4. KONTAK SECTION */
+#kontak {
+    text-align: center;
+    background-image: url('https://img.freepik.com/free-vector/gradient-blur-pink-blue-abstract-background_53876-117324.jpg');
+    /* Background biru muda lembut */
+    border-color: #3498DB;
+}
+
+#kontak:hover{
+    background-image: url('https://img.freepik.com/free-vector/abstract-dark-blue-pink-gradient-texture-grainy_474888-7034.jpg?semt=ais_hybrid&w=740&q=80');
+    border-radius: 0;
+}
+
+#kontak p {
+    font-size: 18px;
+    font-weight: bold;
+    color: #2C3E50;
+    margin-top: 0;
+    margin-bottom: 20px;
+}
+
+#kontak p:hover{
+    color: white;
+}
+
+/* Grouping Button */
+.btn-group {
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+    /* Jarak antar tombol */
+    flex-wrap: wrap;
+}
+
+/* Styling Tombol Sosial Media */
+.btn-sosmed {
+    background-color: #FFFFFF;
+    color: gery;
+    border: 2px solid grey;
+    border-radius: 8px;
+    padding: 10px 20px;
+    /* Padding tombol */
+    font-weight: bold;
+    font-size: 14px;
+    box-shadow: 2px 4px 6px rgba(0, 0, 0, 0.1);
+}
+
+/* Efek Hover Tombol */
+.btn-sosmed:active{
+    background-color: green;
+}
+.btn-sosmed:hover {
+    /* background-color: grey; */
+    /* color: #FFFFFF; */
+    box-shadow: 0px 4px 10px grey;
+}
+
+
+/* 5. HOBI SECTION */
+#hobi {
+    background-color: #FFFFFF;
+    border-color: #9B59B6;
+    /* Border putus-putus ungu mewah */
+}
+
+#hobi h3 {
+    text-align: center;
+    color: #9B59B6;
+    margin-top: 0;
+    margin-bottom: 20px;
+    font-size: 20px;
+}
+
+/* Styling list hobi */
+.hobby-list {
+    list-style-type: none;
+    /* Menghilangkan bullet point default bulat hitam */
+    padding: 0;
+    margin: 0;
+    display: flex;
+    gap: 10px;
+}
+
+/* Setiap item hobi dibuat seperti kartu kecil yang interaktif */
+.hobby-item {
+    border: 1px solid #EAECEE;
+    border-left: 5px solid #9B59B6;
+    /* Border tebal di sebelah kiri */
+    border-radius: 8px;
+    padding: 12px 15px;
+    margin-bottom: 12px;
+    font-size: 15px;
+    color: #34495E;
+    box-shadow: 0px 2px 5px rgba(0, 0, 0, 0.05);
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    /* Jarak antara emoji dan teks hobi */
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+/* Efek interaktif saat list hobi disorot */
+.hobby-item:hover {
+    transform: translateX(5px);
+    /* Geser sedikit ke kanan */
+    box-shadow: 0px 4px 8px rgba(155, 89, 182, 0.15);
+}
+
+/* 6. FORM SECTION */
+#form-section {
+    background-color: #FFFFFF;
+    border-color: #E67E22;
+    /* Border jingga hangat */
+}
+
+#form-section h3 {
+    text-align: center;
+    color: #E67E22;
+    margin-top: 0;
+    margin-bottom: 20px;
+    font-size: 20px;
+}
+
+/* Pengaturan Layout Form */
+.form-group {
+    margin-bottom: 15px;
+    /* Jarak antar kolom input */
+}
+
+.form-group label {
+    display: block;
+    font-size: 14px;
+    font-weight: bold;
+    color: #34495E;
+    margin-bottom: 5px;
+    /* Jarak label ke input */
+}
+
+/* Styling Input & Textarea */
+.form-input {
+    width: 100%;
+    padding: 12px;
+    /* Padding dalam input */
+    border: 2px solid #BDC3C7;
+    border-radius: 8px;
+    box-sizing: border-box;
+    /* Agar padding tidak merusak ukuran lebar */
+    font-size: 14px;
+    color: #2C3E50;
+    background-color: #F9F9F9;
+    transition: border-color 0.3s ease;
+}
+
+/* Efek saat input diklik (focus) */
+.form-input:focus {
+    outline: none;
+    border-color: #E67E22;
+    /* Berubah warna sesuai tema form */
+    background-color: #FFFFFF;
+}
+
+/* Tombol Kirim Form */
+.btn-submit {
+    width: 100%;
+    background-color: #E67E22;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    padding: 14px;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+    box-shadow: 0px 4px 10px rgba(230, 126, 34, 0.3);
+    transition: background-color 0.3s ease, transform 0.2s ease;
+}
+
+.btn-submit:hover {
+    background-color: #D35400;
+    transform: scale(1.02);
+    /* Sedikit membesar saat hover */
+}
+
+#belajar-flex{
+    padding: 15px;
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-end;
+    gap: 10px;
+    width: 100%;
+    height: 300px;
+}
+
+#belajar-grid{
+    padding: 15px;
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    width: 100%;
+    height: 300px;
+}
+
+.anak-1{
+    width: 50px;
+    height: 50px;
+    background-color: white;
+}
+.anak-2{
+    width: 50px;
+    height: 50px;
+    background-color: greenyellow;
+}
+.anak-3{
+    width: 50px;
+    height: 50px;
+    background-color: orange;
+}
+

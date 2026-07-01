@@ -1,0 +1,203 @@
+<!DOCTYPE html>
+<html lang="id">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Profile Website</title>
+    <style>
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            background: #f4f7fb;
+            color: #1f2937;
+            line-height: 1.6;
+        }
+
+        header {
+            background: #2563eb;
+            color: white;
+            padding: 24px 20px;
+            text-align: center;
+        }
+
+        nav {
+            margin-top: 14px;
+        }
+
+        nav a {
+            color: white;
+            font-weight: bold;
+            margin: 0 10px;
+            text-decoration: none;
+        }
+
+        nav a:hover {
+            text-decoration: underline;
+        }
+
+        main {
+            max-width: 900px;
+            margin: 32px auto;
+            padding: 0 20px;
+        }
+
+        .profile-card {
+            background: white;
+            border-radius: 8px;
+            box-shadow: 0 8px 24px rgba(31, 41, 55, 0.12);
+            overflow: hidden;
+        }
+
+        .hero {
+            display: flex;
+            align-items: center;
+            gap: 24px;
+            padding: 32px;
+            border-bottom: 1px solid #e5e7eb;
+        }
+
+        .avatar {
+            width: 140px;
+            height: 140px;
+            border-radius: 50%;
+            background: #dbeafe;
+            border: 5px solid #bfdbfe;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: #1d4ed8;
+            font-size: 48px;
+            font-weight: bold;
+            flex-shrink: 0;
+        }
+
+        .hero h2 {
+            color: #111827;
+            font-size: 32px;
+            margin-bottom: 8px;
+        }
+
+        .hero p {
+            color: #4b5563;
+            font-size: 17px;
+        }
+
+        .content {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 20px;
+            padding: 32px;
+        }
+
+        section {
+            background: #f9fafb;
+            border: 1px solid #e5e7eb;
+            border-radius: 8px;
+            padding: 20px;
+        }
+
+        section h3 {
+            color: #2563eb;
+            margin-bottom: 12px;
+        }
+
+        ul {
+            padding-left: 20px;
+        }
+
+        .contact a {
+            color: #2563eb;
+            font-weight: bold;
+            text-decoration: none;
+        }
+
+        .contact a:hover {
+            text-decoration: underline;
+        }
+
+        footer {
+            color: #6b7280;
+            padding: 22px;
+            text-align: center;
+        }
+
+        @media (max-width: 700px) {
+            .hero {
+                flex-direction: column;
+                text-align: center;
+            }
+
+            .content {
+                grid-template-columns: 1fr;
+            }
+
+            nav a {
+                display: inline-block;
+                margin: 4px 8px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+    <header>
+        <h1>Website Profile</h1>
+        <nav>
+            <a href="#about">Tentang</a>
+            <a href="#skills">Keahlian</a>
+            <a href="#contact">Kontak</a>
+        </nav>
+    </header>
+
+    <main>
+        <div class="profile-card">
+            <div class="hero">
+                <div class="avatar">S</div>
+                <div>
+                    <h2>Halo, Saya Syarif</h2>
+                    <p>Saya adalah pengajar coding website yang senang membantu pemula belajar HTML, CSS, dan dasar-dasar membuat website.</p>
+                </div>
+            </div>
+
+            <div class="content">
+                <section id="about">
+                    <h3>Tentang Saya</h3>
+                    <p>Saya suka berbagi ilmu tentang teknologi dan membuat pembelajaran coding menjadi mudah dipahami, praktis, dan menyenangkan.</p>
+                </section>
+
+                <section id="skills">
+                    <h3>Keahlian</h3>
+                    <ul>
+                        <li>HTML dasar</li>
+                        <li>CSS dasar</li>
+                        <li>Membuat halaman website</li>
+                        <li>Mengajar coding pemula</li>
+                    </ul>
+                </section>
+
+                <section>
+                    <h3>Hobi</h3>
+                    <p>Belajar teknologi baru, membuat desain website sederhana, dan membantu orang lain memahami dunia coding.</p>
+                </section>
+
+                <section id="contact" class="contact">
+                    <h3>Kontak</h3>
+                    <p>Email: syarif@example.com</p>
+                    <p>Instagram: <a href="https://instagram.com" target="_blank">Kunjungi Instagram</a></p>
+                </section>
+            </div>
+        </div>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 Syarif. Semua hak dilindungi.</p>
+    </footer>
+</body>
+
+</html>
